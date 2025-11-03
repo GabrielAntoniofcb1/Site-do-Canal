@@ -58,3 +58,21 @@ footer p {
 nav a:hover {
     color: rgb(160, 58, 255);
 }
+
+@media screen and (max-width:768px) {
+    .container {
+        display: block;
+    
+    }
+    .container__imagem{
+        width: 50vw;
+    }
+}
+
+.lorem-ipsum{
+    display: flex;
+    min-width: 80vw;
+    max-width: 100vw;
+    margin-right: 2rem;
+    margin-left: 2rem;
+}
